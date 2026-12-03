@@ -17,8 +17,12 @@ PhD student at the [University of Trento](https://www.unitn.it/), Italy, working
 ### GitHub stats
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shuyansy/shuyansy/raw/master/profile/stats-dark.svg" />
+  <img alt="GitHub stats" height="165" src="https://github.com/shuyansy/shuyansy/raw/master/profile/stats.svg" />
+</picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=shuyansy&theme=dark&hide_border=true&background=0D1117" />
-  <img alt="GitHub streak stats" src="https://streak-stats.demolab.com/?user=shuyansy&hide_border=true" />
+  <img alt="GitHub streak stats" height="165" src="https://streak-stats.demolab.com/?user=shuyansy&hide_border=true" />
 </picture>
 
-<!-- Rank / trophy cards (github-readme-stats, github-profile-trophy) go here once self-deployed -->
+<!-- Cards are regenerated daily by .github/workflows/profile-cards.yml. Trophy card (profile/trophy.svg) needs a PROFILE_STATS_TOKEN repo secret. -->
