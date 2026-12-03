@@ -25,4 +25,9 @@ PhD student at the [University of Trento](https://www.unitn.it/), Italy, working
   <img alt="GitHub streak stats" height="165" src="https://streak-stats.demolab.com/?user=shuyansy&hide_border=true" />
 </picture>
 
-<!-- Cards are regenerated daily by .github/workflows/profile-cards.yml. Trophy card (profile/trophy.svg) needs a PROFILE_STATS_TOKEN repo secret. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shuyansy/shuyansy/raw/master/profile/trophy-dark.svg" />
+  <img alt="GitHub trophies" src="https://github.com/shuyansy/shuyansy/raw/master/profile/trophy.svg" />
+</picture>
+
+<!-- Cards are regenerated daily by .github/workflows/profile-cards.yml -->
