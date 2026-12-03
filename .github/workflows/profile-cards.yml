@@ -33,12 +33,20 @@ jobs:
           path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Trophy
+      - name: Trophy (light)
         continue-on-error: true
         uses: soulteary/github-profile-trophy-action@v1
         with:
-          options: 'username=${{ github.repository_owner }}&theme=flat&column=7&margin-w=8&no-frame=true&no-bg=true'
+          options: 'username=${{ github.repository_owner }}&theme=flat&column=4&margin-w=8&margin-h=8&no-frame=true&no-bg=true&title=MultiLanguage,Stars,Repositories,Followers,Experience,Commits,PullRequest,Issues'
           path: profile/trophy.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+
+      - name: Trophy (dark)
+        continue-on-error: true
+        uses: soulteary/github-profile-trophy-action@v1
+        with:
+          options: 'username=${{ github.repository_owner }}&theme=darkhub&column=4&margin-w=8&margin-h=8&no-frame=true&no-bg=true&title=MultiLanguage,Stars,Repositories,Followers,Experience,Commits,PullRequest,Issues'
+          path: profile/trophy-dark.svg
           token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       - name: Commit cards
